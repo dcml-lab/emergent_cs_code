@@ -1,0 +1,45 @@
+pools:
+- family: exp12_tsonly_pool_v2
+  name: .
+  condition: g
+  eng: 0
+  deu: 0
+  cs: 2000000000
+  _note: 'cs target far above the ~0.98B-token pool: the builder stops at source exhaustion, i.e. takes ALL leak-free TS'
+trains:
+- run: exp12_tsonly_gpt2sL4_s1
+  pool: exp12_tsonly_pool_v2/.
+  tag: gpt2s
+  n_layer: 4
+  n_embd: 768
+  n_head: 12
+  batch: 64
+  grad_accum: 1
+  gpus: 1
+  seed: 1
+  epochs: 1.0
+  condition: g
+- run: exp12_tsonly_gpt2sL4_s2
+  pool: exp12_tsonly_pool_v2/.
+  tag: gpt2s
+  n_layer: 4
+  n_embd: 768
+  n_head: 12
+  batch: 64
+  grad_accum: 1
+  gpus: 1
+  seed: 2
+  epochs: 1.0
+  condition: g
+- run: exp12_tsonly_gpt2sL4_s3
+  pool: exp12_tsonly_pool_v2/.
+  tag: gpt2s
+  n_layer: 4
+  n_embd: 768
+  n_head: 12
+  batch: 64
+  grad_accum: 1
+  gpus: 1
+  seed: 3
+  epochs: 1.0
+  condition: g

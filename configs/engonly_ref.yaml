@@ -1,0 +1,18 @@
+pools:
+- family: exp12_swd_pools
+  name: p0sw_engonly_f1x
+  condition: bl
+  eng: 1027000000
+  deu: 1000000
+trains:
+- run: exp12_swref_engonly_gpt2sL4_s1
+  pool: exp12_swd_pools/p0sw_engonly_f1x
+  tag: gpt2s
+  n_layer: 4
+  n_embd: 768
+  n_head: 12
+  batch: 64
+  grad_accum: 1
+  gpus: 1
+  seed: 1
+  fixed_tokens: 1028000000

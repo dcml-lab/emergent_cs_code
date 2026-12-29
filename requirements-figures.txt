@@ -1,0 +1,6 @@
+# Pinned to the environment that verified `python figures.py` from the shipped
+# CSVs (Python 3.12.13). Newer versions will probably work; these are known to.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2

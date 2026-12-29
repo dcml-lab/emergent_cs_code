@@ -1,0 +1,17 @@
+# Copy to site.yaml. Only cs_root and env are REQUIRED; partition/account are your
+# cluster's Slurm identity (omit to use the cluster defaults). Every key can be
+# overridden by an UPPERCASE env var of the same name (e.g. CS_ROOT=... python slurm/launch.py ...).
+cs_root: /path/to/workdir            # writable: data/, runs/, logs/ live here
+env: /path/to/venv                   # python venv with requirements.txt installed
+partition: gpu                       # GPU partition
+account: mylab
+cpu_partition: cpu                   # data-prep arrays
+cpu_account: mylab
+# derived data locations (defaults shown; omit to use $cs_root/data/...)
+# tokenizer: $cs_root/data/sw_union_tokenizer
+# clean_dir: $cs_root/data/fineweb_clean
+# mono_heldout: $cs_root/data/soloweb_heldout
+# ts_heldout: $cs_root/data/ts_heldout
+# denglisch_eval: $cs_root/data/valid_denglisch_manual_cs.jsonl
+# ts_leakfree: $cs_root/data/tongueswitcher_train_leakfree.jsonl
+# acs_pairs: $cs_root/data/acs_pairs.csv
