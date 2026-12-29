@@ -2,7 +2,7 @@
 
 > **Find the [models](https://huggingface.co/drooryck/emergent-codeswitching-models) and [data](https://huggingface.co/datasets/drooryck/emergent-codeswitching-data) on 🤗 Hugging Face.**
 
-Code for the paper [*Code-Switching Ability Emerges From Bilingual Pre-Training*](https://arxiv.org/abs/2612.22901) ([pdf](https://arxiv.org/pdf/2612.22901)). Six Python files; each `-h` explains itself.
+Code for the paper [*Code-Switching Ability Emerges From Bilingual Pre-Training*](https://arxiv.org/abs/2612.22901) ([pdf](https://arxiv.org/pdf/2612.22901)).
 
 | file | what it does |
 |---|---|
@@ -113,7 +113,7 @@ copies.
 Compute: one 52M model at 2.74B tokens is ~3 h on one H100; reproducing every
 experiment in the paper is ≈6,000 H100-hours.
 
-## 4. Generating code-switched outputs from model
+## 4. Generating code-switched outputs from models
 
 ```bash
 python generate.py prompts --gold $ROOT/data/ts_heldout/valid_tongueswitcher_cs.jsonl \
